@@ -1,0 +1,13 @@
+{
+  "name": "cv-astra-orbe",
+  "private": true,
+  "description": "Compila el núcleo A.S.T.R.A (js/astra/src) en js/astra/astra-orb.js",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "postprocessing": "6.39.6",
+    "three": "0.187.0"
+  }
+}
