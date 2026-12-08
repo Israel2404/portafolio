@@ -1,0 +1,4 @@
+# Dependencias para recompilar el núcleo (no se suben)
+_build/node_modules/
+.DS_Store
+Thumbs.db
