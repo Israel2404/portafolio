@@ -1,0 +1,5 @@
+# Compresión para que el núcleo A.S.T.R.A (js/astra/astra-orb.js) cargue más rápido.
+# Si tu hosting no lo soporta, simplemente se ignora.
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript image/svg+xml application/json
+</IfModule>

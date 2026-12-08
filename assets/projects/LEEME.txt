@@ -1,0 +1,1 @@
+Coloca aquí las capturas reales de tus proyectos (.webp o .jpg, ~1200 px de ancho) y escribe su ruta en el campo image de data/portfolio.js.
