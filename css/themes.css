@@ -1,0 +1,71 @@
+/* =========================================================
+   THEMES — Paleta A.S.T.R.A (oscuro por defecto y claro)
+   Cambia aquí los colores y se actualiza todo el sitio.
+   ========================================================= */
+:root,
+[data-theme="dark"] {
+  --red-bright: #FF003C;
+  --red-tech: #DC143C;
+  --red: #E11D48;            /* acento principal en oscuro (más luminoso que #B91C1C) */
+  --red-main: #B91C1C;
+  --red-dark: #7F001F;
+
+  --bg: #08080C;
+  --bg-2: #0D0D13;
+  --panel: rgba(17, 17, 24, .78);
+  --panel-solid: #111118;
+  --panel-2: rgba(255, 255, 255, .03);
+  --text: #F5F5F7;
+  --text-2: #C4C4CC;
+  --muted: #A1A1AA;
+  --line: rgba(255, 255, 255, .09);
+  --line-red: rgba(255, 0, 60, .38);
+  --glow: 0 0 0 1px rgba(255, 0, 60, .25), 0 0 28px rgba(255, 0, 60, .18);
+  --shadow: 0 20px 50px -20px rgba(0, 0, 0, .8);
+  --chip-bg: rgba(255, 0, 60, .09);
+  --chip-text: #FF5A7A;
+  --grid: rgba(255, 255, 255, .035);
+  --ambient: rgba(255, 0, 60, .14);
+  --on-red: #FFFFFF;
+  --nav-bg: rgba(8, 8, 12, .72);
+
+  /* Colores que lee el canvas del núcleo */
+  --core-a: #FF003C;
+  --core-b: #FFFFFF;
+  --core-c: #7F001F;
+}
+
+[data-theme="light"] {
+  --red: #C8102E;
+  --red-main: #B91C1C;
+  --red-dark: #7F001F;
+
+  --bg: #F5F5F7;
+  --bg-2: #FFFFFF;
+  --panel: rgba(255, 255, 255, .86);
+  --panel-solid: #FFFFFF;
+  --panel-2: rgba(8, 8, 12, .025);
+  --text: #111118;
+  --text-2: #3F3F46;
+  --muted: #63636D;
+  --line: rgba(17, 17, 24, .1);
+  --line-red: rgba(200, 16, 46, .32);
+  --glow: 0 0 0 1px rgba(200, 16, 46, .18), 0 10px 30px -12px rgba(200, 16, 46, .28);
+  --shadow: 0 18px 40px -22px rgba(17, 17, 24, .28);
+  --chip-bg: rgba(200, 16, 46, .07);
+  --chip-text: #A50E26;
+  --grid: rgba(17, 17, 24, .045);
+  --ambient: rgba(220, 20, 60, .08);
+  --on-red: #FFFFFF;
+  --nav-bg: rgba(245, 245, 247, .78);
+
+  --core-a: #DC143C;
+  --core-b: #111118;
+  --core-c: #B91C1C;
+}
+
+/* Transición suave al cambiar de tema */
+html.theme-anim,
+html.theme-anim * {
+  transition: background-color .45s ease, border-color .45s ease, color .3s ease, box-shadow .45s ease !important;
+}
